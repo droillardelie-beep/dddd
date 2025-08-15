@@ -1,0 +1,12 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="20" viewBox="0 0 120 20" fill="none">
+  <rect width="120" height="20" fill="#8B1E1E"/>
+  <g stroke="#CFAF6D" stroke-width="1.1">
+    <path d="M5 10 L10 5 L15 10 L10 15 Z"/>
+    <path d="M25 10 L30 5 L35 10 L30 15 Z"/>
+    <path d="M45 10 L50 5 L55 10 L50 15 Z"/>
+    <path d="M65 10 L70 5 L75 10 L70 15 Z"/>
+    <path d="M85 10 L90 5 L95 10 L90 15 Z"/>
+    <path d="M105 10 L110 5 L115 10 L110 15 Z"/>
+  </g>
+</svg>
